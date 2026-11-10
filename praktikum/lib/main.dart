@@ -1,4 +1,4 @@
-import 'package:belajarflutter/login_page.dart';
+import 'package:belajarflutter/ui/produk_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -11,8 +11,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const MaterialApp(
-      title: 'Flutter Menu',
-      home: LoginPage(),
+      title: 'Toko Kita',
+      debugShowCheckedModeBanner: false,
+      home: ProdukPage(),
     );
   }
 }

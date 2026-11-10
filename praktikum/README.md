@@ -1,4 +1,4 @@
-# Modul 2 & Modul 3 - Praktikum Pemrograman Mobile (Flutter)
+# Praktikum Pemrograman Mobile (Flutter)
 
 ---
 
@@ -9,9 +9,9 @@
 1. **Layar Hello World (`lib/hello_world.dart`)**: Menampilkan teks `Hello World` di tengah layar menggunakan `Scaffold`, `AppBar`, dan `Center`.
 2. **Layar Widget Column (`lib/column_widget.dart`)**: Menyusun teks `Kolom 1` sampai `Kolom 4` secara vertikal menggunakan widget `Column`.
 3. **Layar Widget Row (`lib/row_widget.dart`)**: Menyusun teks `Row 1` sampai `Row 4` secara horizontal menggunakan widget `Row`.
-4. **Layar Form Produk (`lib/ui/produk_form.dart`)**: Menampilkan form input `Kode Produk`, `Nama Produk`, dan `Harga` serta tombol `Simpan` yang menavigasi ke halaman detail produk.
-5. **Layar Detail Produk (`lib/ui/produk_detail.dart`)**: Menampilkan data `Kode Produk`, `Nama Produk`, dan `Harga Produk` yang dikirim dari halaman form.
-6. **Layar List Data Produk (`lib/ui/produk_page.dart`)**: Menampilkan daftar produk (`Kulkas`, `Playstation`, `Radio`) menggunakan `ListView` berisi `Card` dan `ListTile`.
+4. **Layar Form Produk (`lib/ui/produk_form.dart`)**: Menampilkan form input `Kode Produk`, `Nama Produk`, dan `Harga`.
+5. **Layar Detail Produk (`lib/ui/produk_detail.dart`)**: Menampilkan detail data produk.
+6. **Layar List Data Produk (`lib/ui/produk_page.dart`)**: Menampilkan daftar produk menggunakan `ListView` berisi `Card` dan `ListTile`.
 
 ### Bukti Tampilan Layar
 
@@ -67,3 +67,42 @@
 - Layar 4 (About Page):
 
   ![About Page](screenshots/about_page.png)
+
+---
+
+## Modul 4 - Operasi CRUD dengan API CodeIgniter 4 (Aplikasi Toko Kita)
+
+### Hasil Praktikum
+
+1. **Model Data (`lib/model/`)**: Membuat model `Login` (`login.dart`), `Registrasi` (`registrasi.dart`), dan `Produk` (`produk.dart`) beserta factory `fromJson` untuk parsing data JSON API.
+2. **Layar Registrasi (`lib/ui/registrasi_page.dart`)**: Form registrasi dengan validasi input `Nama` (minimal 3 karakter), `Email` (format email valid), `Password` (minimal 6 karakter), dan `Konfirmasi Password`.
+3. **Layar Login Toko Kita (`lib/ui/login_page.dart`)**: Form login dengan validasi `Email` dan `Password` serta tautan `Registrasi` menuju `RegistrasiPage`.
+4. **Layar List Produk (`lib/ui/produk_page.dart`)**: Menampilkan daftar produk (`Kamera`, `Kulkas`, `Mesin Cuci`) menggunakan `ItemProduk`, tombol tambah (`+`) menuju `ProdukForm`, serta `Drawer` dengan menu `Logout`.
+5. **Layar Detail Produk (`lib/ui/produk_detail.dart`)**: Menampilkan kode, nama, dan harga produk beserta tombol `EDIT` (membuka `ProdukForm` mode ubah) dan `DELETE` (dialog konfirmasi hapus).
+6. **Layar Tambah & Ubah Produk (`lib/ui/produk_form.dart`)**: Mendukung dua mode yaitu `TAMBAH PRODUK` (`SIMPAN`) dan `UBAH PRODUK` (`UBAH`) lengkap dengan validasi field.
+
+### Bukti Tampilan Layar
+
+- Layar 1 (Registrasi):
+
+  ![Registrasi Toko Kita](screenshots/toko_registrasi.png)
+
+- Layar 2 (Login Toko Kita):
+
+  ![Login Toko Kita](screenshots/toko_login.png)
+
+- Layar 3 (List Produk):
+
+  ![List Produk](screenshots/toko_list_produk.png)
+
+- Layar 4 (Tambah Produk):
+
+  ![Tambah Produk](screenshots/toko_tambah_produk.png)
+
+- Layar 5 (Detail Produk):
+
+  ![Detail Produk](screenshots/toko_detail_produk.png)
+
+- Layar 6 (Ubah Produk):
+
+  ![Ubah Produk](screenshots/toko_ubah_produk.png)
