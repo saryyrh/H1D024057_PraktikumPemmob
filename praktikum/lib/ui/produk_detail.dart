@@ -1,5 +1,8 @@
+import 'package:belajarflutter/bloc/produk_bloc.dart';
 import 'package:belajarflutter/model/produk.dart';
 import 'package:belajarflutter/ui/produk_form.dart';
+import 'package:belajarflutter/ui/produk_page.dart';
+import 'package:belajarflutter/widget/warning_dialog.dart';
 import 'package:flutter/material.dart';
 
 class ProdukDetail extends StatefulWidget {
@@ -44,7 +47,11 @@ class _ProdukDetailState extends State<ProdukDetail> {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        OutlinedButton(
+        ElevatedButton(
+          style: ElevatedButton.styleFrom(
+            backgroundColor: Colors.green,
+            foregroundColor: Colors.black,
+          ),
           child: const Text('EDIT'),
           onPressed: () {
             Navigator.push(
@@ -57,7 +64,11 @@ class _ProdukDetailState extends State<ProdukDetail> {
             );
           },
         ),
-        OutlinedButton(
+        ElevatedButton(
+          style: ElevatedButton.styleFrom(
+            backgroundColor: Colors.red,
+            foregroundColor: Colors.black,
+          ),
           child: const Text('DELETE'),
           onPressed: () => confirmHapus(),
         ),
@@ -71,7 +82,28 @@ class _ProdukDetailState extends State<ProdukDetail> {
       actions: [
         OutlinedButton(
           child: const Text('Ya'),
-          onPressed: () {},
+          onPressed: () {
+            ProdukBloc.deleteProduk(id: widget.produk!.id).then(
+              (value) {
+                if (!mounted) return;
+                Navigator.of(context).pushReplacement(
+                  MaterialPageRoute(
+                    builder: (context) => const ProdukPage(),
+                  ),
+                );
+              },
+              onError: (error) {
+                if (!mounted) return;
+                Navigator.pop(context);
+                showDialog(
+                  context: context,
+                  builder: (context) => const WarningDialog(
+                    description: 'Hapus data gagal, silahkan coba lagi',
+                  ),
+                );
+              },
+            );
+          },
         ),
         OutlinedButton(
           child: const Text('Batal'),

@@ -106,3 +106,29 @@
 - Layar 6 (Ubah Produk):
 
   ![Ubah Produk](screenshots/toko_ubah_produk.png)
+
+
+---
+
+## Modul 5 - Integrasi Rest API, Bloc, Helper, dan Dialog (Toko Kita)
+
+### Hasil Praktikum
+
+1. **Helper & Manajemen Token (`lib/helpers/`)**: Membuat `UserInfo` (`user_info.dart`) untuk menyimpan/menghapus token dan user ID di `SharedPreferences`, `AppException` (`app_exception.dart`), `Api` (`api.dart`) untuk request `POST`/`GET`/`DELETE`, dan `ApiUrl` (`api_url.dart`) berisi endpoint Rest API.
+2. **Bloc Controller (`lib/bloc/`)**: Membuat `RegistrasiBloc`, `LoginBloc`, `LogoutBloc`, dan `ProdukBloc` (`getProduks`, `addProduk`, `updateProduk`, `deleteProduk`).
+3. **Common Dialog Widget (`lib/widget/`)**: Membuat `SuccessDialog` (`success_dialog.dart`) dan `WarningDialog` (`warning_dialog.dart`) untuk menampilkan status `SUKSES` dan `GAGAL`.
+4. **Integrasi UI & Autentikasi (`lib/main.dart`, `lib/ui/`)**: Mengecek status login di `MyApp`, mengintegrasikan registrasi, login, logout, `FutureBuilder` pada `ProdukPage`, simpan/ubah pada `ProdukForm`, serta hapus produk pada `ProdukDetail` (dengan tombol `EDIT` hijau dan `DELETE` merah).
+
+### Bukti Tampilan Layar
+
+- Layar 1 (Dialog Sukses Registrasi):
+
+  ![Dialog Sukses](screenshots/toko_sukses_dialog.png)
+
+- Layar 2 (Dialog Gagal Login):
+
+  ![Dialog Gagal](screenshots/toko_gagal_dialog.png)
+
+- Layar 3 (Detail Produk - Tombol EDIT Hijau & DELETE Merah):
+
+  ![Detail Produk](screenshots/toko_detail_produk.png)
